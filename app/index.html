@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChemScope</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#stage-heading">Skip to evidence</a>
+  <div id="app">
+    <header class="masthead">
+      <a class="brand" href="#stage-heading" data-action="reset" aria-label="ChemScope home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 31 20 9 34 25"/><circle cx="7" cy="31" r="4"/><circle cx="20" cy="9" r="5"/><circle cx="34" cy="25" r="4"/></svg>
+        ChemScope
+      </a>
+      <nav id="steps" aria-label="Guided stages"></nav>
+      <a href="#chem-lab-heading">Live H₄ experiment</a>
+      <div id="view-controls" class="view-controls"></div>
+    </header>
+    <p id="loading" class="loading" role="status">Verifying the saved archives…</p>
+    <noscript><p class="error-panel">JavaScript is required to browse the saved evidence.</p></noscript>
+    <section id="error" class="error-panel" role="alert" hidden></section>
+    <div id="workspace" hidden>
+      <aside id="persistent-status" class="persistent-status" aria-label="Execution and gate status"></aside>
+      <main>
+        <header id="stage-intro" class="stage-intro"></header>
+        <section id="controls" class="controls-panel" aria-label="Saved settings"></section>
+        <div id="stage-content"></div>
+        <section id="provenance-panel" aria-label="Provenance and limitations"></section>
+      </main>
+      <footer id="stage-footer" class="stage-footer"></footer>
+    </div>
+    <p id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+  </div>
+<section id="report-panel" class="report-panel" aria-labelledby="report-heading" hidden>
+  <h2 id="report-heading">Result report</h2>
+  <div class="report-actions">
+    <button id="report-close" type="button">Close report</button>
+    <button id="report-download" type="button" disabled>Download report</button>
+  </div>
+  <p id="report-status" role="status"></p>
+  <pre id="report-text" tabindex="0" aria-label="Result report in Markdown"></pre>
+</section>
+
+<section id="chem-live-lab" class="chem-live-lab" aria-labelledby="chem-lab-heading">
+  <h2 id="chem-lab-heading">Live H₄ experiment</h2>
+  <p>This separate experiment samples the archived fitted H₄ circuit, selects orbital strings, and solves the selected Hamiltonian with NumPy. It uses Qiskit's local simulator and runs once per page load.</p>
+  <p>H₄ chain, 1.0 Å spacing, STO-3G, four electrons: eight molecular qubits plus two ordering-check bits. The archived logical circuit has 368 CX gates; this is a small integration demo with reused fitting costs.</p>
+  <div class="chem-lab-controls">
+    <label>Requested shots <select id="chem-lab-shots"><option>128</option><option selected>512</option><option>1024</option></select></label>
+    <label>Per-spin selection cap <select id="chem-lab-cap"><option selected>2</option><option>4</option><option>6</option></select></label>
+    <button id="chem-lab-run" type="button">Run H₄ experiment</button>
+    <button id="chem-lab-collect" type="button" disabled>Check existing job</button>
+    <button id="chem-lab-download" type="button" disabled>Download live record</button>
+  </div>
+  <p id="chem-lab-status" role="status" aria-live="polite">Preparing the experiment controls…</p>
+  <div id="chem-lab-output" hidden>
+    <p id="chem-lab-execution"></p>
+    <p id="chem-lab-summary"></p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Live H4 projected energies">
+      <table><caption>Separate live projection — unchanged archived study above</caption><thead><tr><th scope="col">Selection</th><th scope="col">Dimension</th><th scope="col">Total energy (Ha)</th><th scope="col">Reference error (mHa)</th><th scope="col">Preparation</th></tr></thead><tbody id="chem-lab-results"></tbody></table>
+    </div>
+  </div>
+  <p>Common cap; actual dimensions and preparation costs can differ. Uniform and CISD selection use no new quantum shots; CISD weights and circuit fitting are archived. Particle-sector rejected counts are reported. One run gives no statistical improvement claim. The revision-1 improvement gate remains <strong>NOT APPLIED</strong>.</p>
+</section>
+
+<script type="module" src="/main.js"></script>
+</body>
+</html>

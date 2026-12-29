@@ -1,0 +1,38 @@
+{
+  "description": "SHA-256 hashes of the saved study files. The page checks them before it shows any result.",
+  "inputs": {
+    "results/chemscope-pilot-v1/evaluation-freeze-v1.json": "6cd1fcb7327914339feddbfd6c3487691913dbe4f27563ffc6592708dd7e344b",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-0/manifest.json": "7a827c67fd34d15700e2e86df128ed696f66a89cae480911d8b0e5ee0e543112",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-0/summary.json": "7fed47c315869d295dbaffdf9247c442fcedf7bb6e4a32946703c0d9645ab188",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-0/rows.json": "78c7b2d7d6a6e390a8cd9c68e2c5c5ad3c6a609db6f9f043259d4c148b208242",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-0/instances/h4-r1000/instance.json": "182458e733aa9c92d13b8a83c51e9bb06fc1f83f36bd99964959aaac4eda865c",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-0/instances/h6-r1200/instance.json": "ebb428804677a427286222806943b49112a3dd6f765eea1679d4efc94fddb480",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-0/instances/h6-r1800/instance.json": "5b3413f5fb1abe7f2a94058d41f729f093da926aa139361684ea029eb4c72209",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-0/instances/h6-r2200/instance.json": "f5eb81c84a06f5ee25037dfd444629b23953ed8b05e4b39854c1898399111238",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-1/manifest.json": "92d77c2ac82d725c768fb6bf7625a68af3dfd3866e1a44456300332fa8bc1ff8",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-1/summary.json": "7fed47c315869d295dbaffdf9247c442fcedf7bb6e4a32946703c0d9645ab188",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-1/rows.json": "f607d83729b6de3abef51359eb93735a3fef7bb0639d0f2f7ea49e9e40e26e53",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-1/instances/h4-r1000/instance.json": "1ece43775b9e0068aa2d6136716cdc098096def511463ae5cbebe32159fcc41d",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-1/instances/h6-r1200/instance.json": "f06f9879d0b0bf7fbf5d55587f90c4d9ed16183e3f128113f9e54e6afbd9883b",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-1/instances/h6-r1800/instance.json": "0fb771265ce9591e63e7d11ccaa4da83a4f0ca81bcc3528a94749e96ca0a421a",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-1/instances/h6-r2200/instance.json": "fa9b841aac4ebb2997e26a0aad9750022b7eaab0ed02d67b572006493fd8adcd",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-2/manifest.json": "18a1fb2df712964692c84be691e8e9432bed0ba7a66ca08d1a09b6952f4f78f8",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-2/summary.json": "ffec6d8e7f9741d1e16732498b4b63832012449ade7a370f9ff3ababf36ced9e",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-2/rows.json": "78c6e93c2353b9a36ef3893807439029c73f29a845489deaf2a133a1777a8c98",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-2/instances/h4-r1000/instance.json": "d33a6456a7783c4963ead1f8c6446ef7ba331b597e266ef3cc4272df9581270e",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-2/instances/h6-r1200/instance.json": "73905aa74afedf186e7d5a1b7967953ccd88949a4b6e7612c8b63fdaaef3e01d",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-2/instances/h6-r1800/instance.json": "52c87ad2bfde69c7292f9336d248b8eff5404237dc038958ea059c666cdfa61c",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-2/instances/h6-r2200/instance.json": "3c7f5f1e669b96a3744333f3c5f1cdf87f87dee31e797afc2ba5f9a759378853",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-3/manifest.json": "b0e297d81f1749beeb29f7be7a5867867cbbfd32190b1270fde91d231c94e9e5",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-3/summary.json": "7fed47c315869d295dbaffdf9247c442fcedf7bb6e4a32946703c0d9645ab188",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-3/rows.json": "0574ccc4ef1759ab855fa363c5f20c7ad51b4e929dacf4c388db2dfc56454b98",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-3/instances/h4-r1000/instance.json": "0bd01a42d8a5ab4e90258fec550bff09cc3a88ba9e6065e05963893823f100f5",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-3/instances/h6-r1200/instance.json": "a2ad4222e968d33bc5279bbddb3d022eff086816f82be090af1ab97e193b187f",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-3/instances/h6-r1800/instance.json": "42b5fc6b432b93ea37abb8b20fed98c43130622c91c5b8bd13bef4120ba90ae3",
+    "results/chemscope-pilot-v1/evaluation-r1-hashseed-3/instances/h6-r2200/instance.json": "a939114f5f508ae5ca4114fdcabf8e80f010bf5f2924610b0fdc59ae827566fb"
+  },
+  "cited_report": {
+    "path": "docs/study-results.md",
+    "sha256": "694a8ee8021c24f48fe4bbc133da865e5fe13f44613c13a5aeedec2f9e7a4d14"
+  }
+}

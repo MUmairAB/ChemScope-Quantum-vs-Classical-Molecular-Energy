@@ -1,0 +1,7131 @@
+{
+ "schema": "chemscope-h4-live-input",
+ "version": 1,
+ "source": {
+  "archive_sha256": "cc13bab712daf7de933b9d11a439086fa7ef6dfdce511dd801f99b926793f3aa",
+  "bound_qpy_sha256": "2ff9ba65137113ff31d013d15a02888be1ee576d115c0afc58e2dcdd9ef9cdb0",
+  "instance_sha256": "182458e733aa9c92d13b8a83c51e9bb06fc1f83f36bd99964959aaac4eda865c",
+  "hamiltonian_sha256": "d8b846a511990cb696a420f109dd2a26b8d4311643880342e50ef6fd9ae8865e",
+  "replicate": 0,
+  "parameter_source": "archived fitted parameters; no new fitting",
+  "probability_max_residual": 4.218847493575595e-15
+ },
+ "instance": {
+  "instance_id": "h4-r1000",
+  "num_atoms": 4,
+  "spacing_angstrom": 1.0,
+  "geometry_angstrom": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    0.0,
+    2.0
+   ],
+   [
+    0.0,
+    0.0,
+    3.0
+   ]
+  ],
+  "basis": "sto-3g",
+  "num_orbitals": 4,
+  "num_electrons": [
+   2,
+   2
+  ],
+  "nuclear_repulsion": 2.29310124732,
+  "hf_energy": -2.098545936998006,
+  "orbital_energies": [
+   -0.6233416630297234,
+   -0.38254419750979396,
+   0.2966000409230516,
+   0.8657553218724313
+  ],
+  "seconds": {
+   "rhf_and_integrals": 0.033873749896883965,
+   "rhf": 0.03003091597929597
+  }
+ },
+ "reference": {
+  "energy": -2.16638744863476,
+  "fci_solver_energy": -2.1663874486347625,
+  "agreement": 2.6645352591003757e-15,
+  "spin_square": 5.121863476209937e-31,
+  "first_excitation_gap": 0.23263021512017978,
+  "sector_dimension": 36,
+  "seconds": {
+   "dense": 0.0001782500185072422,
+   "total": 0.0010199160315096378
+  },
+  "role": "scoring reference only; never used for fitting or selection"
+ },
+ "fit": {
+  "settings": {
+   "optimizer": "scipy.optimize.minimize COBYLA (PRIMA implementation)",
+   "max_calls_per_start": 2000,
+   "rhobeg": 0.2,
+   "tol": 1e-06,
+   "perturbation_seed": 901,
+   "perturbation_scale": 0.05,
+   "time_limit_seconds": 900.0
+  },
+  "starts": [
+   {
+    "start": "zeros",
+    "initial_parameters": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "status": "completed",
+    "optimizer_message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+    "calls": 515,
+    "best_call": 505,
+    "best_energy": -2.13511267645983,
+    "best_parameters": [
+     0.024927117833727756,
+     -1.1265519136963999e-06,
+     -3.063855519062442e-06,
+     -0.020074884366251086,
+     0.024927396931309666,
+     1.4432849856637662e-06,
+     3.7494361588603997e-06,
+     -0.020074221828339546,
+     -0.05701626826383372,
+     -0.04047839361172232,
+     -0.16472643134739662,
+     -0.03636997426154702
+    ],
+    "first_energy": -2.098545936997989
+   },
+   {
+    "start": "perturbed",
+    "initial_parameters": [
+     -0.04568241598458471,
+     -0.038354805737486626,
+     -0.021602652296760432,
+     0.07009211073792983,
+     0.0402246005051737,
+     0.04327336984041206,
+     0.03344469165809441,
+     0.008054751586966311,
+     -0.041728674153901545,
+     0.0018633180940110265,
+     -0.028273844032158185,
+     0.03968465243448541
+    ],
+    "status": "completed",
+    "optimizer_message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+    "calls": 561,
+    "best_call": 559,
+    "best_energy": -2.135112676459628,
+    "best_parameters": [
+     0.024927662146726353,
+     -1.1772014260464968e-06,
+     -3.28044138875454e-06,
+     -0.020074118648903554,
+     0.024926917839888752,
+     8.855304432130029e-07,
+     3.407988177654237e-06,
+     -0.020074990503689792,
+     -0.05701606665694221,
+     -0.04047812860975342,
+     -0.16472572388566548,
+     -0.03636962609943685
+    ],
+    "first_energy": -2.0905663322161185
+   }
+  ],
+  "seconds": 11.960821666987613,
+  "status": "completed",
+  "chosen_start": "zeros",
+  "energy": -2.13511267645983,
+  "parameters": [
+   0.024927117833727756,
+   -1.1265519136963999e-06,
+   -3.063855519062442e-06,
+   -0.020074884366251086,
+   0.024927396931309666,
+   1.4432849856637662e-06,
+   3.7494361588603997e-06,
+   -0.020074221828339546,
+   -0.05701626826383372,
+   -0.04047839361172232,
+   -0.16472643134739662,
+   -0.03636997426154702
+  ],
+  "probability_seconds": 0.008525999961420894
+ },
+ "cisd": {
+  "energy": -2.1650318417805323,
+  "correlation_energy": -0.0664859047825263,
+  "pooled_weights": {
+   "3": 1.8798401398949276,
+   "5": 0.07359181502433028,
+   "6": 0.019933877428779348,
+   "9": 0.015160688527142464,
+   "10": 0.00968780135948411,
+   "12": 0.0017856777653360047
+  },
+  "seconds": 0.008583499933592975,
+  "status": "completed"
+ },
+ "circuit": {
+  "num_qubits": 8,
+  "global_phase": 0.7853981633977245,
+  "operations": [
+   {
+    "name": "x",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "x",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.024927117833727756
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.024927117833727756
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -1.1265519136963999e-06
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.1265519136963999e-06
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -3.063855519062442e-06
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     3.063855519062442e-06
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.020074884366251086
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.020074884366251086
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "x",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "x",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     0.024927396931309666
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     -0.024927396931309666
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.4432849856637662e-06
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     -1.4432849856637662e-06
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     3.7494361588603997e-06
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     -3.7494361588603997e-06
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     -0.020074221828339546
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     0.020074221828339546
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.01425406706595843
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.01425406706595843
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.01425406706595843
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.01425406706595843
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.01425406706595843
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.01425406706595843
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.01425406706595843
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.01425406706595843
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.01011959840293058
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.01011959840293058
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.01011959840293058
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.01011959840293058
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     0.01011959840293058
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.01011959840293058
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.01011959840293058
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     -0.01011959840293058
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     1,
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     0
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     0
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     4,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     4
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     4
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.041181607836849154
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.041181607836849154
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.041181607836849154
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.041181607836849154
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.041181607836849154
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.041181607836849154
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.041181607836849154
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.041181607836849154
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     2
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     6
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.009092493565386755
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.009092493565386755
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.009092493565386755
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.009092493565386755
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     0.009092493565386755
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.009092493565386755
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.009092493565386755
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     -0.009092493565386755
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     2,
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     1
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     1
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     3,
+     2
+    ],
+    "parameters": []
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     5,
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     3
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     3
+    ],
+    "parameters": [
+     -3.141592653589793
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     6,
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     5
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     5
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "cx",
+    "qubits": [
+     7,
+     6
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   },
+   {
+    "name": "sx",
+    "qubits": [
+     7
+    ],
+    "parameters": []
+   },
+   {
+    "name": "rz",
+    "qubits": [
+     7
+    ],
+    "parameters": [
+     1.5707963267948966
+    ]
+   }
+  ]
+ },
+ "hamiltonian": {
+  "labels": [
+   "IIIIIIII",
+   "IIIIIIIZ",
+   "IIIIIYZY",
+   "IIIIIXZX",
+   "IIIIIIZI",
+   "IIIIYZYI",
+   "IIIIXZXI",
+   "IIIIIZII",
+   "IIIIZIII",
+   "IIIZIIII",
+   "IYZYIIII",
+   "IXZXIIII",
+   "IIZIIIII",
+   "YZYIIIII",
+   "XZXIIIII",
+   "IZIIIIII",
+   "ZIIIIIII",
+   "IIIIIIZZ",
+   "IIIIYZYZ",
+   "IIIIXZXZ",
+   "IIIIIYIY",
+   "IIIIIXIX",
+   "IIIIYXXY",
+   "IIIIYYYY",
+   "IIIIXXYY",
+   "IIIIYYXX",
+   "IIIIXXXX",
+   "IIIIXYYX",
+   "IIIIIZIZ",
+   "IIIIZIIZ",
+   "IIIIZYZY",
+   "IIIIZXZX",
+   "IIIZIIIZ",
+   "IIIZIYZY",
+   "IIIZIXZX",
+   "IIYYIIYY",
+   "IIXXIIYY",
+   "IIYYIIXX",
+   "IIXXIIXX",
+   "IIYYYZZY",
+   "IIXXYZZY",
+   "IIYYXZZX",
+   "IIXXXZZX",
+   "IYZYIIIZ",
+   "IXZXIIIZ",
+   "IYZYIYZY",
+   "IXZXIYZY",
+   "IYZYIXZX",
+   "IXZXIXZX",
+   "YZZYIIYY",
+   "XZZXIIYY",
+   "YZZYIIXX",
+   "XZZXIIXX",
+   "YZZYYZZY",
+   "XZZXYZZY",
+   "YZZYXZZX",
+   "XZZXXZZX",
+   "IIZIIIIZ",
+   "IIZIIYZY",
+   "IIZIIXZX",
+   "IYYIIIYY",
+   "IXXIIIYY",
+   "IYYIIIXX",
+   "IXXIIIXX",
+   "IYYIYZZY",
+   "IXXIYZZY",
+   "IYYIXZZX",
+   "IXXIXZZX",
+   "YZYIIIIZ",
+   "XZXIIIIZ",
+   "YZYIIYZY",
+   "XZXIIYZY",
+   "YZYIIXZX",
+   "XZXIIXZX",
+   "IZIIIIIZ",
+   "IZIIIYZY",
+   "IZIIIXZX",
+   "YYIIIIYY",
+   "XXIIIIYY",
+   "YYIIIIXX",
+   "XXIIIIXX",
+   "YYIIYZZY",
+   "XXIIYZZY",
+   "YYIIXZZX",
+   "XXIIXZZX",
+   "ZIIIIIIZ",
+   "ZIIIIYZY",
+   "ZIIIIXZX",
+   "IIIIIZZI",
+   "IIIIYIYI",
+   "IIIIXIXI",
+   "IIIIZIZI",
+   "IIIZIIZI",
+   "IIIZYZYI",
+   "IIIZXZXI",
+   "IIYYIYYI",
+   "IIXXIYYI",
+   "IIYYIXXI",
+   "IIXXIXXI",
+   "IYZYIIZI",
+   "IXZXIIZI",
+   "IYZYYZYI",
+   "IXZXYZYI",
+   "IYZYXZXI",
+   "IXZXXZXI",
+   "YZZYIYYI",
+   "XZZXIYYI",
+   "YZZYIXXI",
+   "XZZXIXXI",
+   "IIZIIIZI",
+   "IIZIYZYI",
+   "IIZIXZXI",
+   "IYYIIYYI",
+   "IXXIIYYI",
+   "IYYIIXXI",
+   "IXXIIXXI",
+   "YZYIIIZI",
+   "XZXIIIZI",
+   "YZYIYZYI",
+   "XZXIYZYI",
+   "YZYIXZXI",
+   "XZXIXZXI",
+   "IZIIIIZI",
+   "IZIIYZYI",
+   "IZIIXZXI",
+   "YYIIIYYI",
+   "XXIIIYYI",
+   "YYIIIXXI",
+   "XXIIIXXI",
+   "ZIIIIIZI",
+   "ZIIIYZYI",
+   "ZIIIXZXI",
+   "IIIIZZII",
+   "IIIZIZII",
+   "IIYYYYII",
+   "IIXXYYII",
+   "IIYYXXII",
+   "IIXXXXII",
+   "IYZYIZII",
+   "IXZXIZII",
+   "YZZYYYII",
+   "XZZXYYII",
+   "YZZYXXII",
+   "XZZXXXII",
+   "IIZIIZII",
+   "IYYIYYII",
+   "IXXIYYII",
+   "IYYIXXII",
+   "IXXIXXII",
+   "YZYIIZII",
+   "XZXIIZII",
+   "IZIIIZII",
+   "YYIIYYII",
+   "XXIIYYII",
+   "YYIIXXII",
+   "XXIIXXII",
+   "ZIIIIZII",
+   "IIIZZIII",
+   "IYZYZIII",
+   "IXZXZIII",
+   "IIZIZIII",
+   "YZYIZIII",
+   "XZXIZIII",
+   "IZIIZIII",
+   "ZIIIZIII",
+   "IIZZIIII",
+   "YZYZIIII",
+   "XZXZIIII",
+   "IYIYIIII",
+   "IXIXIIII",
+   "YXXYIIII",
+   "YYYYIIII",
+   "XXYYIIII",
+   "YYXXIIII",
+   "XXXXIIII",
+   "XYYXIIII",
+   "IZIZIIII",
+   "ZIIZIIII",
+   "ZYZYIIII",
+   "ZXZXIIII",
+   "IZZIIIII",
+   "YIYIIIII",
+   "XIXIIIII",
+   "ZIZIIIII",
+   "ZZIIIIII"
+  ],
+  "coefficients": [
+   [
+    -2.6245790607368096,
+    0.0
+   ],
+   [
+    0.18136485425588397,
+    0.0
+   ],
+   [
+    0.005562062566267337,
+    0.0
+   ],
+   [
+    0.005562062566267337,
+    0.0
+   ],
+   [
+    0.08792645297899461,
+    0.0
+   ],
+   [
+    -0.01726648182974619,
+    0.0
+   ],
+   [
+    -0.01726648182974619,
+    0.0
+   ],
+   [
+    -0.07904409522721775,
+    0.0
+   ],
+   [
+    -0.3346121364807205,
+    0.0
+   ],
+   [
+    0.18136485425588392,
+    0.0
+   ],
+   [
+    0.005562062566267309,
+    0.0
+   ],
+   [
+    0.005562062566267309,
+    0.0
+   ],
+   [
+    0.08792645297899472,
+    0.0
+   ],
+   [
+    -0.01726648182974617,
+    0.0
+   ],
+   [
+    -0.01726648182974617,
+    0.0
+   ],
+   [
+    -0.07904409522721767,
+    0.0
+   ],
+   [
+    -0.3346121364807205,
+    0.0
+   ],
+   [
+    0.06963751637089913,
+    0.0
+   ],
+   [
+    0.010290895655724535,
+    0.0
+   ],
+   [
+    0.010290895655724535,
+    0.0
+   ],
+   [
+    0.022048952666509032,
+    0.0
+   ],
+   [
+    0.022048952666509032,
+    0.0
+   ],
+   [
+    0.01138811189888959,
+    0.0
+   ],
+   [
+    0.024418228025864706,
+    0.0
+   ],
+   [
+    0.01303011612697512,
+    0.0
+   ],
+   [
+    0.01303011612697512,
+    0.0
+   ],
+   [
+    0.024418228025864706,
+    0.0
+   ],
+   [
+    0.01138811189888959,
+    0.0
+   ],
+   [
+    0.08454049215503281,
+    0.0
+   ],
+   [
+    0.10647069436918274,
+    0.0
+   ],
+   [
+    0.01123446588623114,
+    0.0
+   ],
+   [
+    0.01123446588623114,
+    0.0
+   ],
+   [
+    0.12432123024086111,
+    0.0
+   ],
+   [
+    0.020391309248366657,
+    0.0
+   ],
+   [
+    0.020391309248366657,
+    0.0
+   ],
+   [
+    0.039345496473446546,
+    0.0
+   ],
+   [
+    0.039345496473446546,
+    0.0
+   ],
+   [
+    0.039345496473446546,
+    0.0
+   ],
+   [
+    0.039345496473446546,
+    0.0
+   ],
+   [
+    -0.01077101077577919,
+    0.0
+   ],
+   [
+    -0.01077101077577919,
+    0.0
+   ],
+   [
+    -0.01077101077577919,
+    0.0
+   ],
+   [
+    -0.01077101077577919,
+    0.0
+   ],
+   [
+    0.020391309248366657,
+    0.0
+   ],
+   [
+    0.020391309248366657,
+    0.0
+   ],
+   [
+    0.026958020312268707,
+    0.0
+   ],
+   [
+    0.026958020312268707,
+    0.0
+   ],
+   [
+    0.026958020312268707,
+    0.0
+   ],
+   [
+    0.026958020312268707,
+    0.0
+   ],
+   [
+    -0.010771010775779187,
+    0.0
+   ],
+   [
+    -0.010771010775779187,
+    0.0
+   ],
+   [
+    -0.010771010775779187,
+    0.0
+   ],
+   [
+    -0.010771010775779187,
+    0.0
+   ],
+   [
+    0.024267383733806772,
+    0.0
+   ],
+   [
+    0.024267383733806772,
+    0.0
+   ],
+   [
+    0.024267383733806772,
+    0.0
+   ],
+   [
+    0.024267383733806772,
+    0.0
+   ],
+   [
+    0.10898301284434567,
+    0.0
+   ],
+   [
+    -0.0024512967097182706,
+    0.0
+   ],
+   [
+    -0.0024512967097182706,
+    0.0
+   ],
+   [
+    0.024500249376227305,
+    0.0
+   ],
+   [
+    0.024500249376227305,
+    0.0
+   ],
+   [
+    0.024500249376227305,
+    0.0
+   ],
+   [
+    0.024500249376227305,
+    0.0
+   ],
+   [
+    0.013240123935001024,
+    0.0
+   ],
+   [
+    0.013240123935001024,
+    0.0
+   ],
+   [
+    0.013240123935001024,
+    0.0
+   ],
+   [
+    0.013240123935001024,
+    0.0
+   ],
+   [
+    0.021061906431503723,
+    0.0
+   ],
+   [
+    0.021061906431503723,
+    0.0
+   ],
+   [
+    0.024628235833890608,
+    0.0
+   ],
+   [
+    0.024628235833890608,
+    0.0
+   ],
+   [
+    0.024628235833890608,
+    0.0
+   ],
+   [
+    0.024628235833890608,
+    0.0
+   ],
+   [
+    0.11149851246730152,
+    0.0
+   ],
+   [
+    0.001715644090546482,
+    0.0
+   ],
+   [
+    0.001715644090546482,
+    0.0
+   ],
+   [
+    0.03765835196086573,
+    0.0
+   ],
+   [
+    0.03765835196086573,
+    0.0
+   ],
+   [
+    0.03765835196086573,
+    0.0
+   ],
+   [
+    0.03765835196086573,
+    0.0
+   ],
+   [
+    -0.010242366225162948,
+    0.0
+   ],
+   [
+    -0.010242366225162948,
+    0.0
+   ],
+   [
+    -0.010242366225162948,
+    0.0
+   ],
+   [
+    -0.010242366225162948,
+    0.0
+   ],
+   [
+    0.1307380781029895,
+    0.0
+   ],
+   [
+    0.021476832111394086,
+    0.0
+   ],
+   [
+    0.021476832111394086,
+    0.0
+   ],
+   [
+    0.07762035180280269,
+    0.0
+   ],
+   [
+    0.025545241612758715,
+    0.0
+   ],
+   [
+    0.025545241612758715,
+    0.0
+   ],
+   [
+    0.08982499235931951,
+    0.0
+   ],
+   [
+    0.10898301284434567,
+    0.0
+   ],
+   [
+    0.02106190643150372,
+    0.0
+   ],
+   [
+    0.02106190643150372,
+    0.0
+   ],
+   [
+    0.024500249376227305,
+    0.0
+   ],
+   [
+    0.024500249376227305,
+    0.0
+   ],
+   [
+    0.024500249376227305,
+    0.0
+   ],
+   [
+    0.024500249376227305,
+    0.0
+   ],
+   [
+    -0.0024512967097182706,
+    0.0
+   ],
+   [
+    -0.0024512967097182706,
+    0.0
+   ],
+   [
+    0.024628235833890615,
+    0.0
+   ],
+   [
+    0.024628235833890615,
+    0.0
+   ],
+   [
+    0.024628235833890615,
+    0.0
+   ],
+   [
+    0.024628235833890615,
+    0.0
+   ],
+   [
+    0.01324012393500102,
+    0.0
+   ],
+   [
+    0.01324012393500102,
+    0.0
+   ],
+   [
+    0.01324012393500102,
+    0.0
+   ],
+   [
+    0.01324012393500102,
+    0.0
+   ],
+   [
+    0.11340654085696743,
+    0.0
+   ],
+   [
+    0.0010141136741284459,
+    0.0
+   ],
+   [
+    0.0010141136741284459,
+    0.0
+   ],
+   [
+    0.034320700021946586,
+    0.0
+   ],
+   [
+    0.034320700021946586,
+    0.0
+   ],
+   [
+    0.034320700021946586,
+    0.0
+   ],
+   [
+    0.034320700021946586,
+    0.0
+   ],
+   [
+    0.0010141136741284459,
+    0.0
+   ],
+   [
+    0.0010141136741284459,
+    0.0
+   ],
+   [
+    0.02616132340392529,
+    0.0
+   ],
+   [
+    0.02616132340392529,
+    0.0
+   ],
+   [
+    0.02616132340392529,
+    0.0
+   ],
+   [
+    0.02616132340392529,
+    0.0
+   ],
+   [
+    0.11194105182474927,
+    0.0
+   ],
+   [
+    0.0007036131121399738,
+    0.0
+   ],
+   [
+    0.0007036131121399738,
+    0.0
+   ],
+   [
+    0.02484162850061874,
+    0.0
+   ],
+   [
+    0.02484162850061874,
+    0.0
+   ],
+   [
+    0.02484162850061874,
+    0.0
+   ],
+   [
+    0.02484162850061874,
+    0.0
+   ],
+   [
+    0.1159863157632448,
+    0.0
+   ],
+   [
+    0.023384508442908167,
+    0.0
+   ],
+   [
+    0.023384508442908167,
+    0.0
+   ],
+   [
+    0.07943848987158028,
+    0.0
+   ],
+   [
+    0.11149851246730152,
+    0.0
+   ],
+   [
+    0.037658351960865734,
+    0.0
+   ],
+   [
+    0.037658351960865734,
+    0.0
+   ],
+   [
+    0.037658351960865734,
+    0.0
+   ],
+   [
+    0.037658351960865734,
+    0.0
+   ],
+   [
+    0.0017156440905464823,
+    0.0
+   ],
+   [
+    0.0017156440905464823,
+    0.0
+   ],
+   [
+    -0.010242366225162948,
+    0.0
+   ],
+   [
+    -0.010242366225162948,
+    0.0
+   ],
+   [
+    -0.010242366225162948,
+    0.0
+   ],
+   [
+    -0.010242366225162948,
+    0.0
+   ],
+   [
+    0.11194105182474927,
+    0.0
+   ],
+   [
+    0.02484162850061874,
+    0.0
+   ],
+   [
+    0.02484162850061874,
+    0.0
+   ],
+   [
+    0.02484162850061874,
+    0.0
+   ],
+   [
+    0.02484162850061874,
+    0.0
+   ],
+   [
+    0.0007036131121399739,
+    0.0
+   ],
+   [
+    0.0007036131121399739,
+    0.0
+   ],
+   [
+    0.11685143671498703,
+    0.0
+   ],
+   [
+    0.040616104745416666,
+    0.0
+   ],
+   [
+    0.040616104745416666,
+    0.0
+   ],
+   [
+    0.040616104745416666,
+    0.0
+   ],
+   [
+    0.040616104745416666,
+    0.0
+   ],
+   [
+    0.12005459461699694,
+    0.0
+   ],
+   [
+    0.1307380781029895,
+    0.0
+   ],
+   [
+    0.02147683211139409,
+    0.0
+   ],
+   [
+    0.02147683211139409,
+    0.0
+   ],
+   [
+    0.1159863157632448,
+    0.0
+   ],
+   [
+    0.023384508442908163,
+    0.0
+   ],
+   [
+    0.023384508442908163,
+    0.0
+   ],
+   [
+    0.12005459461699694,
+    0.0
+   ],
+   [
+    0.14526149677322647,
+    0.0
+   ],
+   [
+    0.06963751637089913,
+    0.0
+   ],
+   [
+    0.010290895655724535,
+    0.0
+   ],
+   [
+    0.010290895655724535,
+    0.0
+   ],
+   [
+    0.022048952666509032,
+    0.0
+   ],
+   [
+    0.022048952666509032,
+    0.0
+   ],
+   [
+    0.01138811189888959,
+    0.0
+   ],
+   [
+    0.024418228025864706,
+    0.0
+   ],
+   [
+    0.01303011612697512,
+    0.0
+   ],
+   [
+    0.01303011612697512,
+    0.0
+   ],
+   [
+    0.024418228025864706,
+    0.0
+   ],
+   [
+    0.01138811189888959,
+    0.0
+   ],
+   [
+    0.08454049215503281,
+    0.0
+   ],
+   [
+    0.10647069436918274,
+    0.0
+   ],
+   [
+    0.01123446588623114,
+    0.0
+   ],
+   [
+    0.01123446588623114,
+    0.0
+   ],
+   [
+    0.07762035180280269,
+    0.0
+   ],
+   [
+    0.025545241612758715,
+    0.0
+   ],
+   [
+    0.025545241612758715,
+    0.0
+   ],
+   [
+    0.08982499235931951,
+    0.0
+   ],
+   [
+    0.07943848987158028,
+    0.0
+   ]
+  ]
+ }
+}

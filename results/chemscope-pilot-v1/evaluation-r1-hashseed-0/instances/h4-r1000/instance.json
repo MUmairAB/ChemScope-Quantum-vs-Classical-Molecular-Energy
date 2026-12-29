@@ -1,0 +1,367 @@
+{
+  "instance": {
+    "instance_id": "h4-r1000",
+    "num_atoms": 4,
+    "spacing_angstrom": 1.0,
+    "geometry_angstrom": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.0
+      ]
+    ],
+    "basis": "sto-3g",
+    "num_orbitals": 4,
+    "num_electrons": [
+      2,
+      2
+    ],
+    "nuclear_repulsion": 2.29310124732,
+    "hf_energy": -2.098545936998006,
+    "orbital_energies": [
+      -0.6233416630297234,
+      -0.38254419750979396,
+      0.2966000409230516,
+      0.8657553218724313
+    ],
+    "seconds": {
+      "rhf_and_integrals": 0.033873749896883965,
+      "rhf": 0.03003091597929597
+    }
+  },
+  "reference": {
+    "energy": -2.16638744863476,
+    "fci_solver_energy": -2.1663874486347625,
+    "agreement": 2.6645352591003757e-15,
+    "spin_square": 5.121863476209937e-31,
+    "first_excitation_gap": 0.23263021512017978,
+    "sector_dimension": 36,
+    "seconds": {
+      "dense": 0.0001782500185072422,
+      "total": 0.0010199160315096378
+    },
+    "role": "scoring reference only; never used for fitting or selection"
+  },
+  "qubit_map": [
+    {
+      "qubit": 0,
+      "spin": "alpha",
+      "orbital": 0
+    },
+    {
+      "qubit": 1,
+      "spin": "alpha",
+      "orbital": 1
+    },
+    {
+      "qubit": 2,
+      "spin": "alpha",
+      "orbital": 2
+    },
+    {
+      "qubit": 3,
+      "spin": "alpha",
+      "orbital": 3
+    },
+    {
+      "qubit": 4,
+      "spin": "beta",
+      "orbital": 0
+    },
+    {
+      "qubit": 5,
+      "spin": "beta",
+      "orbital": 1
+    },
+    {
+      "qubit": 6,
+      "spin": "beta",
+      "orbital": 2
+    },
+    {
+      "qubit": 7,
+      "spin": "beta",
+      "orbital": 3
+    }
+  ],
+  "bit_convention": "outcome integer bit q is qubit q; displayed strings read q[2n-1]...q0",
+  "checks": {
+    "qubit_sector_discrepancy": 3.552713678800501e-15,
+    "hartree_fock_outcome": "00110011",
+    "hartree_fock_circuit_energy": -2.098545936997989,
+    "hartree_fock_energy_agreement": 1.687538997430238e-14
+  },
+  "circuit": {
+    "excitations": [
+      [
+        [
+          0
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          4
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          5
+        ],
+        [
+          7
+        ]
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    ],
+    "reference_qpy": {
+      "path": "ansatz_reference.qpy",
+      "sha256": "4d9a213d1bca211d7157070abeea886424c0ed6cd5478d8c624c38e725c7ccc8"
+    },
+    "synthesized_qpy": {
+      "path": "ansatz_synthesized.qpy",
+      "sha256": "669d9a1469fbea13223a8a64ce2d33487f8640fd6d136d0cb31b943e526457f2"
+    },
+    "resources": {
+      "basis_gates": [
+        "cx",
+        "rz",
+        "sx",
+        "x"
+      ],
+      "optimization_level": 1,
+      "seed_transpiler": 0,
+      "num_qubits": 8,
+      "num_parameters": 12,
+      "depth": 477,
+      "size": 737,
+      "operation_counts": {
+        "cx": 368,
+        "rz": 238,
+        "sx": 127,
+        "x": 4
+      },
+      "two_qubit_gates": 368,
+      "meaning": "logical gates in a Qiskit basis; not IonQ native or compiled cost"
+    }
+  },
+  "fit": {
+    "settings": {
+      "optimizer": "scipy.optimize.minimize COBYLA (PRIMA implementation)",
+      "max_calls_per_start": 2000,
+      "rhobeg": 0.2,
+      "tol": 1e-06,
+      "perturbation_seed": 901,
+      "perturbation_scale": 0.05,
+      "time_limit_seconds": 900.0
+    },
+    "starts": [
+      {
+        "start": "zeros",
+        "initial_parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "completed",
+        "optimizer_message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "calls": 515,
+        "best_call": 505,
+        "best_energy": -2.13511267645983,
+        "best_parameters": [
+          0.024927117833727756,
+          -1.1265519136963999e-06,
+          -3.063855519062442e-06,
+          -0.020074884366251086,
+          0.024927396931309666,
+          1.4432849856637662e-06,
+          3.7494361588603997e-06,
+          -0.020074221828339546,
+          -0.05701626826383372,
+          -0.04047839361172232,
+          -0.16472643134739662,
+          -0.03636997426154702
+        ],
+        "first_energy": -2.098545936997989
+      },
+      {
+        "start": "perturbed",
+        "initial_parameters": [
+          -0.04568241598458471,
+          -0.038354805737486626,
+          -0.021602652296760432,
+          0.07009211073792983,
+          0.0402246005051737,
+          0.04327336984041206,
+          0.03344469165809441,
+          0.008054751586966311,
+          -0.041728674153901545,
+          0.0018633180940110265,
+          -0.028273844032158185,
+          0.03968465243448541
+        ],
+        "status": "completed",
+        "optimizer_message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "calls": 561,
+        "best_call": 559,
+        "best_energy": -2.135112676459628,
+        "best_parameters": [
+          0.024927662146726353,
+          -1.1772014260464968e-06,
+          -3.28044138875454e-06,
+          -0.020074118648903554,
+          0.024926917839888752,
+          8.855304432130029e-07,
+          3.407988177654237e-06,
+          -0.020074990503689792,
+          -0.05701606665694221,
+          -0.04047812860975342,
+          -0.16472572388566548,
+          -0.03636962609943685
+        ],
+        "first_energy": -2.0905663322161185
+      }
+    ],
+    "seconds": 11.960821666987613,
+    "status": "completed",
+    "chosen_start": "zeros",
+    "energy": -2.13511267645983,
+    "parameters": [
+      0.024927117833727756,
+      -1.1265519136963999e-06,
+      -3.063855519062442e-06,
+      -0.020074884366251086,
+      0.024927396931309666,
+      1.4432849856637662e-06,
+      3.7494361588603997e-06,
+      -0.020074221828339546,
+      -0.05701626826383372,
+      -0.04047839361172232,
+      -0.16472643134739662,
+      -0.03636997426154702
+    ],
+    "probability_seconds": 0.008525999961420894
+  },
+  "cisd": {
+    "energy": -2.1650318417805323,
+    "correlation_energy": -0.0664859047825263,
+    "pooled_weights": {
+      "3": 1.8798401398949276,
+      "5": 0.07359181502433028,
+      "6": 0.019933877428779348,
+      "9": 0.015160688527142464,
+      "10": 0.00968780135948411,
+      "12": 0.0017856777653360047
+    },
+    "seconds": 0.008583499933592975,
+    "status": "completed"
+  }
+}

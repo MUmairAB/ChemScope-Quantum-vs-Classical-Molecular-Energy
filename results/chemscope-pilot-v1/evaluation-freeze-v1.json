@@ -1,0 +1,26 @@
+{
+  "protocol": "chemscope-pilot-v1",
+  "revision": 1,
+  "status": "frozen",
+  "frozen_utc": "2026-10-03T22:21:10.996237+00:00",
+  "primary_python_hash_seed": 0,
+  "robustness_python_hash_seeds": [
+    1,
+    2,
+    3
+  ],
+  "source_sha256": {
+    "chemscope/src/chemscope/__init__.py": "e39bd691976d6ef002c82f35bf6b30ea83062caae5654bbe9f55bb1289611fb9",
+    "chemscope/src/chemscope/analysis.py": "e02c96fba1cf53473f1f1e8d46df1d38290443c0ce9be5737a1e04b8ec1df34f",
+    "chemscope/src/chemscope/circuits.py": "2908d6ef0968df0341c54a5a9dbb4cce39152906493c35087a152e7b16f6f565",
+    "chemscope/src/chemscope/molecules.py": "b27ea2bba162cf7b730703d7b12e5ff4fa914384c8c1356e64f39be360f5b007",
+    "chemscope/src/chemscope/pilot.py": "9192bd6de2927551ce8f889d5cd7c9602005106976f8c573e48ceb97f00cedb9",
+    "chemscope/src/chemscope/qubits.py": "9ef4d2f00d9353d8409a4c1660f0692bf046e6893ff731028a34c0a6b23ef1e7",
+    "chemscope/src/chemscope/sources.py": "3106f4ba01633e27df0b27323fae3ee1bc819aee7efb5118c5b0e87d220c26ea",
+    "chemscope/src/chemscope/subspace.py": "6dd1f7e493d36965b2f71486f7349c8fb49db6236a4cfd6928edabb16ccd9b49",
+    "chemscope/pyproject.toml": "dda6ed99e55fadeb753f5d2702529eb892f49d456c4a54f502b6df93813e665e",
+    "chemscope/requirements-lock.txt": "e20d13f50ee37cb48bf9035dbe02ab9e9a553188d36a719cf37fecbfc43524a1",
+    "docs/experiments/chemscope-pilot-v1.md": "7e56fed7b70984f59fec73dbf8f0ced0c3783ed201cf1a6ace559cfc778aa287",
+    "docs/projects/chemscope.md": "4fde2c2e216e99565a24d52f8fd878c2cf76fdd86039c96e019e2528676ba840"
+  }
+}

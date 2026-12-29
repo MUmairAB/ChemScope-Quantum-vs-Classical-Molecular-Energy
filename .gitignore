@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+# New runs of the study
+results/chemscope-pilot-v1/*-20*/
